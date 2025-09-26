@@ -68,6 +68,15 @@ Click the extension icon in your toolbar to:
 - See recent attempt history
 - Clear logged attempts
 
+### Emergency Override
+
+If you absolutely need to bypass the blocking (for legitimate reasons):
+
+**Windows/Linux:** Hold `Ctrl + Shift` while clicking
+**Mac:** Hold `Cmd + Shift` while clicking
+
+This override combination will allow the click to proceed normally without showing the warning message. Use this sparingly and only when necessary.
+
 ### Customization
 
 You can modify the blocking behavior by editing the source files:

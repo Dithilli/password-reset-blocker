@@ -284,6 +284,13 @@
   }
 
   function showWarning(event) {
+    // Check for override combination: Ctrl+Shift+Click (or Cmd+Shift+Click on Mac)
+    if (event.ctrlKey && event.shiftKey || event.metaKey && event.shiftKey) {
+      // Allow the click to proceed normally
+      console.log('Password Reset Blocker: Override activated - allowing action');
+      return;
+    }
+
     event.preventDefault();
     event.stopPropagation();
     event.stopImmediatePropagation();
@@ -299,6 +306,7 @@
       <p><strong>Talk to David instead!</strong></p>
       <p>He will help you with your password.</p>
       <button id="prb-close">OK, I understand</button>
+      <p style="font-size: 11px; color: #888; margin-top: 15px;">Emergency override: Ctrl+Shift+Click (or Cmd+Shift+Click)</p>
     `;
 
     overlay.appendChild(messageBox);
