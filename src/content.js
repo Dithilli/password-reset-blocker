@@ -306,7 +306,6 @@
       <p><strong>Talk to David instead!</strong></p>
       <p>He will help you with your password.</p>
       <button id="prb-close">OK, I understand</button>
-      <p style="font-size: 11px; color: #888; margin-top: 15px;">Emergency override: Ctrl+Shift+Click (or Cmd+Shift+Click)</p>
     `;
 
     overlay.appendChild(messageBox);
